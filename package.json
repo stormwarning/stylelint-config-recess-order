@@ -52,7 +52,7 @@
 	},
 	"prettier": "@zazen/prettier-config",
 	"devDependencies": {
-		"@changesets/cli": "3.0.3",
+		"@changesets/cli": "3.1.0",
 		"@zazen/changesets-changelog": "3.0.0",
 		"@zazen/eslint-config": "6.10.0",
 		"@zazen/prettier-config": "1.1.4",
